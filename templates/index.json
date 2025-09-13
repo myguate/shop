@@ -1,1 +1,171 @@
-{"sections":{"multicolumn_UPUK6E":{"type":"multicolumn","blocks":{"column_acGxhb":{"type":"column","settings":{"image":"shopify:\/\/shop_images\/electronics-and-accessories-bold-1-middle.jpg","title":"","text":"","link_label":"","link":""}},"column_86grq6":{"type":"column","settings":{"image":"shopify:\/\/shop_images\/electronics-and-accessories-bold-4-middle.jpg","title":"","text":"","link_label":"","link":""}},"column_xqjwhj":{"type":"column","settings":{"image":"shopify:\/\/shop_images\/electronics-and-accessories-bold-5-middle.jpg","title":"","text":"","link_label":"","link":"shopify:\/\/pages\/contact"}}},"block_order":["column_acGxhb","column_86grq6","column_xqjwhj"],"settings":{"title":"","heading_size":"h0","image_width":"full","image_ratio":"portrait","columns_desktop":3,"column_alignment":"left","background_style":"primary","button_label":"","button_link":"","color_scheme":"inverse","columns_mobile":"1","swipe_on_mobile":true,"padding_top":24,"padding_bottom":48}},"rich_text_WbNABt":{"type":"rich-text","blocks":{"heading_mNJydK":{"type":"heading","settings":{"heading":"We ignite the digital revolution in Guatemala, offering cutting-edge electronics that resonate with the adventurous spirit of youth.","heading_size":"h0"}}},"block_order":["heading_mNJydK"],"settings":{"desktop_content_position":"center","content_alignment":"center","color_scheme":"inverse","full_width":true,"padding_top":4,"padding_bottom":68}},"featured_collection_tgCLgk":{"type":"featured-collection","settings":{"title":"","heading_size":"h2","description":"","show_description":false,"description_style":"body","collection":"all","products_to_show":4,"columns_desktop":4,"full_width":false,"show_view_all":false,"view_all_style":"link","enable_desktop_slider":true,"color_scheme":"accent-1","image_ratio":"portrait","image_shape":"default","show_secondary_image":true,"show_vendor":false,"show_rating":false,"quick_add":"standard","columns_mobile":"1","swipe_on_mobile":false,"padding_top":48,"padding_bottom":64}},"multicolumn_gACVCY":{"type":"multicolumn","blocks":{"column_MW84Hh":{"type":"column","settings":{"image":"shopify:\/\/shop_images\/electronics-and-accessories-bold-2-bottom.jpg","title":"<strong>Innovative Gadgets<\/strong>","text":"<p>Transforming daily life with the latest tech wonders, tailored for the youthful spirit.<\/p>","link_label":"Shop now","link":""}},"column_yyJrYr":{"type":"column","settings":{"image":"shopify:\/\/shop_images\/electronics-and-accessories-bold-3-middle.jpg","title":"Our mission","text":"<p>Empowering Guatemalan youth through innovative technology, our products redefine connectivity and creativity.<\/p>","link_label":"Get in touch","link":"shopify:\/\/pages\/contact"}}},"block_order":["column_MW84Hh","column_yyJrYr"],"settings":{"title":"","heading_size":"h0","image_width":"full","image_ratio":"square","columns_desktop":2,"column_alignment":"left","background_style":"primary","button_label":"","button_link":"","color_scheme":"accent-3","columns_mobile":"1","swipe_on_mobile":false,"padding_top":48,"padding_bottom":64}}},"order":["multicolumn_UPUK6E","rich_text_WbNABt","featured_collection_tgCLgk","multicolumn_gACVCY"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "multicolumn_UPUK6E": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_acGxhb": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/electronics-and-accessories-bold-1-middle.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_86grq6": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/electronics-and-accessories-bold-4-middle.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_xqjwhj": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/electronics-and-accessories-bold-5-middle.jpg",
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": "shopify://pages/contact"
+          }
+        }
+      },
+      "block_order": [
+        "column_acGxhb",
+        "column_86grq6",
+        "column_xqjwhj"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h0",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "inverse",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 24,
+        "padding_bottom": 48
+      }
+    },
+    "rich_text_WbNABt": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_mNJydK": {
+          "type": "heading",
+          "settings": {
+            "heading": "We ignite the digital revolution in Guatemala, offering cutting-edge electronics that resonate with the adventurous spirit of youth.",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_mNJydK"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "inverse",
+        "full_width": true,
+        "padding_top": 4,
+        "padding_bottom": 68
+      }
+    },
+    "featured_collection_tgCLgk": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "all",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "link",
+        "enable_desktop_slider": true,
+        "color_scheme": "accent-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 48,
+        "padding_bottom": 64
+      }
+    },
+    "multicolumn_gACVCY": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_MW84Hh": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/electronics-and-accessories-bold-2-bottom.jpg",
+            "title": "<strong>Innovative Gadgets</strong>",
+            "text": "<p>Transforming daily life with the latest tech wonders, tailored for the youthful spirit.</p>",
+            "link_label": "Shop now",
+            "link": ""
+          }
+        },
+        "column_yyJrYr": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/electronics-and-accessories-bold-3-middle.jpg",
+            "title": "Our mission",
+            "text": "<p>Empowering Guatemalan youth through innovative technology, our products redefine connectivity and creativity.</p>",
+            "link_label": "Get in touch",
+            "link": "shopify://pages/contact"
+          }
+        }
+      },
+      "block_order": [
+        "column_MW84Hh",
+        "column_yyJrYr"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h0",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "accent-3",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 48,
+        "padding_bottom": 64
+      }
+    }
+  },
+  "order": [
+    "multicolumn_UPUK6E",
+    "rich_text_WbNABt",
+    "featured_collection_tgCLgk",
+    "multicolumn_gACVCY"
+  ]
+}
